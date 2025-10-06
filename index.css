@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  padding-left:0;
+}
+
+.logo span {
+  color: #2196f3;
+}
+
+nav a {
+  margin: 0 25px;
+  text-decoration: none;
+  color: #000;
+}
+
+.contacts {
+  text-align: right;
+}
+
+.hero {
+  background-image: url(company.svg);
+  color: white;
+  text-align: center;
+  padding: 180px 20px;
+}
+
+.button {
+  position: relative;
+  margin-top: 1em;
+}
+.web-button{
+  text-decoration: none;
+  padding: 10px 30px;
+  font-size: 16px;
+  background-color: #008cff;
+  color: rgb(255, 255, 255);
+  border-radius: 5px;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+.web-button:hover {
+  background-color: #0061b1;
+  transform: scale(1.05);
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 15px;
+}
+
+.card {
+  background: white; 
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  width: 260px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 260px;
+  height: 150px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 16px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.services,
+.team {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.team {
+  background-color: #F5F4FA;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.service-images,
+.team-members {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+footer {
+  background-color: #2f303a;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
